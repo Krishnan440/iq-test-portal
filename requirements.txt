@@ -1,6 +1,4 @@
 streamlit
-
 mysql-connector-python
-
-
+matplotlib
 numpy
